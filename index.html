@@ -62,11 +62,10 @@
             background-size: 24px 24px;
             color: #000000;
             font-family: var(--app-font);
-            transition: background-color 0.25s ease, color 0.25s ease;
         }
 
         .brutal-btn {
-            transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.15s ease;
+            transition: transform 0.1s ease, box-shadow 0.1s ease;
         }
         .brutal-btn:active {
             transform: translate(3px, 3px);
@@ -77,111 +76,6 @@
             outline: none;
             background-color: #FFFBEB;
             box-shadow: 4px 4px 0px 0px #000000;
-        }
-
-        /* =========================================================
-           MATERIAL DESIGN 3 OVERRIDES (Activated via body.design-material)
-           ========================================================= */
-        body.design-material {
-            background-image: none;
-            background-color: var(--mat-bg, #F8FAFC);
-            color: var(--mat-text, #0F172A);
-        }
-
-        body.design-material .border-2,
-        body.design-material .border-3,
-        body.design-material .border-4,
-        body.design-material .border-t-2,
-        body.design-material .border-t-3,
-        body.design-material .border-t-4,
-        body.design-material .border-b-3,
-        body.design-material .border-b-4,
-        body.design-material .border-r-2,
-        body.design-material .border-r-3,
-        body.design-material .border-r-4,
-        body.design-material .divide-y-3 > :not([hidden]) ~ :not([hidden]) {
-            border-color: var(--mat-border, rgba(148, 163, 184, 0.28)) !important;
-            border-width: 1px !important;
-        }
-
-        body.design-material .shadow-brutal,
-        body.design-material .shadow-brutal-lg,
-        body.design-material .shadow-brutal-sm {
-            box-shadow: 0 4px 16px -2px rgba(15, 23, 42, 0.08), 0 2px 6px -1px rgba(15, 23, 42, 0.04) !important;
-        }
-
-        body.design-material section,
-        body.design-material input,
-        body.design-material select,
-        body.design-material textarea,
-        body.design-material button,
-        body.design-material table,
-        body.design-material #ov-allocation-bar,
-        body.design-material #settings-modal > div,
-        body.design-material [class*="bg-brutal-"] {
-            border-radius: 16px !important;
-        }
-
-        body.design-material button {
-            border-radius: 9999px !important;
-        }
-
-        body.design-material .brutal-btn:active {
-            transform: scale(0.98) !important;
-            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1) !important;
-        }
-
-        body.design-material .brutal-input:focus {
-            background-color: var(--mat-surface, #FFFFFF) !important;
-            box-shadow: 0 0 0 3px var(--mat-ring, rgba(79, 70, 229, 0.25)) !important;
-        }
-
-        body.design-material .bg-white {
-            background-color: var(--mat-surface, #FFFFFF) !important;
-            color: var(--mat-text, #0F172A) !important;
-        }
-
-        body.design-material .bg-brutal-bg {
-            background-color: var(--mat-surface-alt, #F1F5F9) !important;
-            color: var(--mat-text, #0F172A) !important;
-        }
-
-        body.design-material .bg-brutal-yellow {
-            background-color: var(--mat-primary-container, #E0E7FF) !important;
-            color: var(--mat-on-primary-container, #1E1B4B) !important;
-        }
-
-        body.design-material .bg-brutal-green {
-            background-color: var(--mat-secondary-container, #DCFCE7) !important;
-            color: var(--mat-on-secondary-container, #14532D) !important;
-        }
-
-        body.design-material .bg-brutal-blue {
-            background-color: var(--mat-tertiary-container, #E0F2FE) !important;
-            color: var(--mat-on-tertiary-container, #0C4A6E) !important;
-        }
-
-        body.design-material .bg-brutal-pink,
-        body.design-material .bg-brutal-orange {
-            background-color: var(--mat-accent-container, #FCE7F3) !important;
-            color: var(--mat-on-accent-container, #831843) !important;
-        }
-
-        body.design-material .bg-brutal-red {
-            background-color: #EF4444 !important;
-            color: #FFFFFF !important;
-        }
-
-        body.design-material thead tr.bg-black {
-            background-color: var(--mat-primary, #4F46E5) !important;
-            color: #FFFFFF !important;
-        }
-
-        body.design-material .text-gray-500,
-        body.design-material .text-gray-600,
-        body.design-material .text-gray-700,
-        body.design-material .text-gray-800 {
-            color: var(--mat-muted, #64748B) !important;
         }
 
         /* Custom Scrollbar */
@@ -200,59 +94,7 @@
         ::-webkit-scrollbar-thumb:hover {
             background: var(--theme-accent);
         }
-
-        /* Material Design 3 Scrollbar */
-        body.design-material ::-webkit-scrollbar,
-        html.design-material ::-webkit-scrollbar {
-            width: 8px;
-            height: 8px;
-        }
-        body.design-material ::-webkit-scrollbar-track,
-        html.design-material ::-webkit-scrollbar-track {
-            background: transparent;
-            border-left: none;
-        }
-        body.design-material ::-webkit-scrollbar-thumb,
-        html.design-material ::-webkit-scrollbar-thumb {
-            background: var(--mat-muted, rgba(100, 116, 139, 0.45));
-            border: 2px solid transparent;
-            background-clip: content-box;
-            border-radius: 9999px;
-        }
-        body.design-material ::-webkit-scrollbar-thumb:hover,
-        html.design-material ::-webkit-scrollbar-thumb:hover {
-            background: var(--mat-primary, #4F46E5);
-            border: 2px solid transparent;
-            background-clip: content-box;
-        }
     </style>
-
-    <!-- Early Theme & Design System Bootstrap (Prevents FOUC on reload) -->
-    <script>
-        (function() {
-            try {
-                const raw = localStorage.getItem('iran_bourse_brutalist_v1');
-                if (!raw) return;
-                const parsed = JSON.parse(raw);
-                const s = parsed && parsed.settings ? parsed.settings : {};
-                if (s.designSystem === 'material') {
-                    document.documentElement.classList.add('design-material');
-                    const matThemes = {
-                        indigo: { bg: '#F8FAFC', text: '#0F172A', primary: '#4F46E5', muted: '#64748B' },
-                        emerald: { bg: '#F2FBF7', text: '#064E3B', primary: '#059669', muted: '#4B5563' },
-                        rose: { bg: '#FFF5F7', text: '#4C0519', primary: '#E11D48', muted: '#6B7280' },
-                        dark: { bg: '#0B1120', text: '#F8FAFC', primary: '#6366F1', muted: '#94A3B8' }
-                    };
-                    const mt = matThemes[s.materialTheme] || matThemes.indigo;
-                    document.documentElement.style.setProperty('--mat-bg', mt.bg);
-                    document.documentElement.style.setProperty('--mat-text', mt.text);
-                    document.documentElement.style.setProperty('--mat-primary', mt.primary);
-                    document.documentElement.style.setProperty('--mat-muted', mt.muted);
-                    document.documentElement.style.backgroundColor = mt.bg;
-                }
-            } catch (e) {}
-        })();
-    </script>
 </head>
 <body class="min-h-screen font-sans antialiased selection:bg-brutal-yellow selection:text-black flex flex-col lg:flex-row">
 
@@ -268,63 +110,32 @@
             </div>
             
             <div class="space-y-5">
-                <!-- Design System Switcher (Neubrutalist vs Material Design) -->
-                <div>
-                    <label class="block font-bold uppercase text-sm mb-2">✨ سیستم طراحی رابط کاربری (Design System)</label>
-                    <div class="grid grid-cols-2 gap-2.5">
-                        <button type="button" onclick="setDesignSystem('neubrutalist')" data-system-btn="neubrutalist" class="brutal-btn border-3 border-black p-3 text-xs font-extrabold uppercase bg-brutal-yellow shadow-brutal-sm">
-                            ⬛ نئوبروتالیسم (Neubrutalist)
-                        </button>
-                        <button type="button" onclick="setDesignSystem('material')" data-system-btn="material" class="brutal-btn border-3 border-black p-3 text-xs font-extrabold uppercase bg-white shadow-brutal-sm">
-                            💠 متریال دیزاین (Material 3)
-                        </button>
-                    </div>
-                </div>
-
-                <!-- Theme Selector (Dynamic per Design System) -->
-                <div class="pt-4 border-t-3 border-black">
-                    <label class="block font-bold uppercase text-sm mb-2">🎨 انتخاب تم رنگی (Theme)</label>
-                    
-                    <!-- Neubrutalist Themes -->
-                    <div id="neubrutalist-themes-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                        <button type="button" onclick="applyTheme('classic')" data-theme-btn="classic" class="brutal-btn border-3 border-black p-2 text-xs font-extrabold uppercase bg-[#FFDE00] text-black shadow-brutal-sm">
-                            ⚡ کلاسیک
-                        </button>
-                        <button type="button" onclick="applyTheme('cyber')" data-theme-btn="cyber" class="brutal-btn border-3 border-black p-2 text-xs font-extrabold uppercase bg-[#00F5D4] text-black shadow-brutal-sm">
-                            🌊 سایبر
-                        </button>
-                        <button type="button" onclick="applyTheme('sunset')" data-theme-btn="sunset" class="brutal-btn border-3 border-black p-2 text-xs font-extrabold uppercase bg-[#FF9E00] text-black shadow-brutal-sm">
-                            🔥 غروب
-                        </button>
-                        <button type="button" onclick="applyTheme('mint')" data-theme-btn="mint" class="brutal-btn border-3 border-black p-2 text-xs font-extrabold uppercase bg-[#A3E635] text-black shadow-brutal-sm">
-                            🌿 نعنایی
-                        </button>
-                    </div>
-
-                    <!-- Material Design Themes -->
-                    <div id="material-themes-grid" class="hidden grid-cols-2 sm:grid-cols-4 gap-2">
-                        <button type="button" onclick="applyMaterialTheme('indigo')" data-mat-btn="indigo" class="brutal-btn border-3 border-black p-2 text-xs font-extrabold uppercase bg-indigo-100 text-indigo-950 shadow-brutal-sm">
-                            🔮 نیلی (Indigo)
-                        </button>
-                        <button type="button" onclick="applyMaterialTheme('emerald')" data-mat-btn="emerald" class="brutal-btn border-3 border-black p-2 text-xs font-extrabold uppercase bg-emerald-100 text-emerald-950 shadow-brutal-sm">
-                            🍀 زمردی (Emerald)
-                        </button>
-                        <button type="button" onclick="applyMaterialTheme('rose')" data-mat-btn="rose" class="brutal-btn border-3 border-black p-2 text-xs font-extrabold uppercase bg-rose-100 text-rose-950 shadow-brutal-sm">
-                            🌸 رز (Rose)
-                        </button>
-                        <button type="button" onclick="applyMaterialTheme('dark')" data-mat-btn="dark" class="brutal-btn border-3 border-black p-2 text-xs font-extrabold uppercase bg-slate-800 text-white shadow-brutal-sm">
-                            🌙 تیره (Dark)
-                        </button>
-                    </div>
-                </div>
-
                 <!-- Drop Step Percentage -->
-                <div class="pt-4 border-t-3 border-black">
+                <div>
                     <label class="block font-bold uppercase text-sm mb-1">درصد پله افت پرمیوم (Drop Step %)</label>
                     <p class="text-xs font-mono text-gray-700 mb-2">پله محاسبه افت قیمت اختیار خرید (مثلاً ۱۰٪ برای -۱۰٪، -۲۰٪، -۳۰٪...)</p>
                     <div class="flex gap-2">
                         <input type="number" id="setting-step-pct" min="1" max="50" step="0.5" class="brutal-input w-full border-3 border-black p-2.5 font-mono font-bold text-lg" placeholder="10">
                         <button onclick="saveSettings()" class="brutal-btn bg-brutal-green border-3 border-black px-5 py-2.5 font-extrabold uppercase shadow-brutal whitespace-nowrap">ذخیره</button>
+                    </div>
+                </div>
+
+                <!-- Theme Selector -->
+                <div class="pt-4 border-t-3 border-black">
+                    <label class="block font-bold uppercase text-sm mb-2">🎨 انتخاب تم رنگی (Theme)</label>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2" id="theme-selector-grid">
+                        <button type="button" onclick="applyTheme('classic')" data-theme-btn="classic" class="brutal-btn border-3 border-black p-2 text-xs font-extrabold uppercase bg-[#FFDE00] shadow-brutal-sm">
+                            ⚡ کلاسیک
+                        </button>
+                        <button type="button" onclick="applyTheme('cyber')" data-theme-btn="cyber" class="brutal-btn border-3 border-black p-2 text-xs font-extrabold uppercase bg-[#00F5D4] shadow-brutal-sm">
+                            🌊 سایبر
+                        </button>
+                        <button type="button" onclick="applyTheme('sunset')" data-theme-btn="sunset" class="brutal-btn border-3 border-black p-2 text-xs font-extrabold uppercase bg-[#FF9E00] shadow-brutal-sm">
+                            🔥 غروب
+                        </button>
+                        <button type="button" onclick="applyTheme('mint')" data-theme-btn="mint" class="brutal-btn border-3 border-black p-2 text-xs font-extrabold uppercase bg-[#A3E635] shadow-brutal-sm">
+                            🌿 نعنایی
+                        </button>
                     </div>
                 </div>
 
@@ -452,22 +263,6 @@
                     <span class="flex items-center gap-2.5">
                         <span class="bg-brutal-pink border-2 border-black px-1.5 py-0.5 text-xs font-mono">04</span>
                         <span>یادداشت‌ها</span>
-                    </span>
-                    <span class="font-mono text-xs">→</span>
-                </button>
-
-                <button onclick="navigateTo('sizing')" id="nav-btn-sizing" class="nav-item brutal-btn w-full text-left border-3 border-black p-3 font-extrabold uppercase flex items-center justify-between bg-brutal-bg hover:bg-white shadow-brutal-sm">
-                    <span class="flex items-center gap-2.5">
-                        <span class="bg-brutal-green border-2 border-black px-1.5 py-0.5 text-xs font-mono">05</span>
-                        <span>حجم خرید (۷٪)</span>
-                    </span>
-                    <span class="font-mono text-xs">→</span>
-                </button>
-
-                <button onclick="navigateTo('simulator')" id="nav-btn-simulator" class="nav-item brutal-btn w-full text-left border-3 border-black p-3 font-extrabold uppercase flex items-center justify-between bg-brutal-bg hover:bg-white shadow-brutal-sm">
-                    <span class="flex items-center gap-2.5">
-                        <span class="bg-brutal-blue border-2 border-black px-1.5 py-0.5 text-xs font-mono">06</span>
-                        <span>شبیه‌ساز سود و میانگین</span>
                     </span>
                     <span class="font-mono text-xs">→</span>
                 </button>
@@ -649,13 +444,13 @@
                     <form onsubmit="addTransaction(event)" class="grid grid-cols-1 sm:grid-cols-12 gap-3">
                         <div class="sm:col-span-5">
                             <label class="block text-xs font-mono font-bold uppercase mb-1">تعداد (Quantity)</label>
-                            <input type="text" inputmode="decimal" id="tx-qty" required oninput="formatFormattedInput(this, false)" placeholder="مثلاً: 1,000"
-                                   class="brutal-input w-full bg-white border-3 border-black p-2.5 font-mono font-bold" dir="ltr">
+                            <input type="number" id="tx-qty" required min="0.0001" step="any" placeholder="مثلاً: 100"
+                                   class="brutal-input w-full bg-white border-3 border-black p-2.5 font-mono font-bold">
                         </div>
                         <div class="sm:col-span-5">
                             <label id="tx-price-label" class="block text-xs font-mono font-bold uppercase mb-1">قیمت پرمیوم خرید (Buy Premium)</label>
-                            <input type="text" inputmode="decimal" id="tx-price" required oninput="formatFormattedInput(this, false)" placeholder="مثلاً: 3,000,000"
-                                   class="brutal-input w-full bg-white border-3 border-black p-2.5 font-mono font-bold" dir="ltr">
+                            <input type="number" id="tx-price" required min="0.0001" step="any" placeholder="مثلاً: 100"
+                                   class="brutal-input w-full bg-white border-3 border-black p-2.5 font-mono font-bold">
                         </div>
                         <div class="sm:col-span-2 flex items-end">
                             <button type="submit" id="tx-submit-btn" class="brutal-btn w-full bg-brutal-green text-black border-3 border-black p-2.5 font-extrabold uppercase shadow-brutal-sm">
@@ -712,8 +507,8 @@
                             بارگذاری سر به سر قرارداد فعال ↙
                         </button>
                     </div>
-                    <input type="text" inputmode="decimal" id="drop-base-price" oninput="formatFormattedInput(this, false); handleManualCalcInput(this.value)" placeholder="قیمت پرمیوم را وارد کنید (مثلاً 3,000,000)..."
-                           class="brutal-input w-full border-3 border-black p-4 font-mono font-extrabold text-3xl bg-brutal-bg" dir="ltr">
+                    <input type="number" id="drop-base-price" oninput="handleManualCalcInput(this.value)" step="any" placeholder="قیمت پرمیوم را وارد کنید (مثلاً 100)..."
+                           class="brutal-input w-full border-3 border-black p-4 font-mono font-extrabold text-3xl bg-brutal-bg">
                 </div>
 
                 <!-- Drop Levels Grid -->
@@ -765,8 +560,8 @@
                     </div>
                     <div class="sm:col-span-4">
                         <label class="block text-xs font-mono font-bold uppercase mb-1">مبلغ سود یا زیان (+/-)</label>
-                        <input type="text" inputmode="text" id="daily-amount-input" required oninput="formatFormattedInput(this, true)" placeholder="مثلاً: 5,000,000 یا -1,200,000"
-                               class="brutal-input w-full bg-brutal-bg border-3 border-black p-2.5 font-mono font-bold text-sm" dir="ltr">
+                        <input type="number" id="daily-amount-input" required step="any" placeholder="مثلاً: 5000000 یا -1200000"
+                               class="brutal-input w-full bg-brutal-bg border-3 border-black p-2.5 font-mono font-bold text-sm">
                     </div>
                     <div class="sm:col-span-3">
                         <label class="block text-xs font-mono font-bold uppercase mb-1">توضیحات / نمادها</label>
@@ -829,340 +624,42 @@
             </section>
         </div>
 
-        <!-- PAGE 5: POSITION SIZING (7% RULE & LEADING DIGIT ROUNDING) -->
-        <div id="page-sizing" class="page-section hidden space-y-6">
-            <div class="flex flex-wrap justify-between items-center gap-2 border-b-4 border-black pb-3">
-                <div>
-                    <span class="bg-brutal-green border-2 border-black px-2 py-0.5 font-mono text-xs font-bold">PAGE 05</span>
-                    <h2 class="text-3xl font-extrabold uppercase tracking-tight mt-1">محاسبه مبلغ هر خرید (قانون ۷٪)</h2>
-                </div>
-                <span class="font-mono text-xs font-bold bg-white border-2 border-black px-3 py-1 shadow-brutal-sm">TOTAL × 7% → LEADING DIGIT</span>
-            </div>
-
-            <!-- Live Calculator & Add to Table Card -->
-            <section class="bg-white border-4 border-black shadow-brutal p-6 space-y-5">
-                <form onsubmit="addSizingRow(event)" class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-end">
-                    <div class="sm:col-span-5">
-                        <label class="block text-xs font-mono font-bold uppercase mb-1.5">کل سرمایه (Total Money)</label>
-                        <input type="text" inputmode="decimal" id="sizing-total-input" required
-                               oninput="formatFormattedInput(this, false); updateSizingPreview()"
-                               placeholder="مثلاً: 100,000,000"
-                               class="brutal-input w-full bg-brutal-bg border-3 border-black p-3 font-mono font-extrabold text-xl" dir="ltr">
-                    </div>
-
-                    <div class="sm:col-span-3">
-                        <label class="block text-xs font-mono font-bold uppercase mb-1.5">برچسب / نام سبد (اختیاری)</label>
-                        <input type="text" id="sizing-label-input" placeholder="مثلاً: سبد اصلی"
-                               class="brutal-input w-full bg-brutal-bg border-3 border-black p-3 font-bold text-sm">
-                    </div>
-
-                    <div class="sm:col-span-4 flex gap-2">
-                        <div class="flex-1 bg-brutal-yellow border-3 border-black px-3 py-2 shadow-brutal-sm">
-                            <div class="text-[10px] font-mono font-bold uppercase">مبلغ رند شده هر خرید</div>
-                            <div id="sizing-live-result" class="font-mono font-extrabold text-lg sm:text-xl truncate" dir="ltr">0</div>
-                            <div id="sizing-raw-hint" class="text-[10px] font-mono text-gray-700 truncate" dir="ltr">7% exact: 0</div>
-                        </div>
-                        <button type="submit" class="brutal-btn bg-brutal-green border-3 border-black px-4 py-3 font-extrabold uppercase shadow-brutal whitespace-nowrap">
-                            + افزودن
-                        </button>
-                    </div>
-                </form>
-            </section>
-
-            <!-- Saved Allocations Table -->
-            <section class="bg-white border-4 border-black shadow-brutal p-5 space-y-3">
-                <div class="flex justify-between items-center">
-                    <h3 class="font-extrabold uppercase text-base">جدول محاسبات ذخیره شده</h3>
-                    <span id="sizing-count-badge" class="font-mono text-xs font-bold bg-black text-white px-2 py-0.5">0 ROWS</span>
-                </div>
-                <div class="border-3 border-black overflow-x-auto">
-                    <table class="w-full text-left border-collapse font-mono text-sm">
-                        <thead>
-                            <tr class="bg-black text-white uppercase text-xs">
-                                <th class="p-3 border-r-2 border-gray-700">#</th>
-                                <th class="p-3 border-r-2 border-gray-700">برچسب</th>
-                                <th class="p-3 border-r-2 border-gray-700">کل سرمایه (Total)</th>
-                                <th class="p-3 border-r-2 border-gray-700">۷٪ دقیق (Exact)</th>
-                                <th class="p-3 border-r-2 border-gray-700">مبلغ هر خرید (Rounded)</th>
-                                <th class="p-3 text-center">حذف</th>
-                            </tr>
-                        </thead>
-                        <tbody id="sizing-table-body" class="divide-y-3 divide-black bg-white">
-                            <!-- Rows rendered dynamically -->
-                        </tbody>
-                    </table>
-                </div>
-            </section>
-        </div>
-
-        <!-- PAGE 6: BUY AVERAGE & TARGET PROFIT SIMULATOR -->
-        <div id="page-simulator" class="page-section hidden space-y-6">
-            <div class="flex flex-wrap justify-between items-center gap-2 border-b-4 border-black pb-3">
-                <div>
-                    <span class="bg-brutal-blue border-2 border-black px-2 py-0.5 font-mono text-xs font-bold">PAGE 06</span>
-                    <h2 class="text-3xl font-extrabold uppercase tracking-tight mt-1">شبیه‌ساز میانگین کم کردن و سود هدف</h2>
-                </div>
-                <button onclick="clearSimulatorRows()" class="brutal-btn bg-brutal-red text-white border-3 border-black px-3 py-1.5 font-mono text-xs font-bold uppercase shadow-brutal-sm">
-                    پاک کردن پله‌ها
-                </button>
-            </div>
-
-            <!-- Target Price & Live Output KPIs -->
-            <section class="bg-white border-4 border-black shadow-brutal p-6 space-y-5">
-                <div>
-                    <label class="block text-sm font-mono font-bold uppercase mb-2">🎯 قیمت هدف / فروش فرضی (Target Price)</label>
-                    <input type="text" inputmode="decimal" id="sim-target-price"
-                           oninput="formatFormattedInput(this, false); updateSimulatorResults()"
-                           placeholder="قیمتی که می‌خواهید سود را در آن محاسبه کنید وارد کنید (مثلاً: 1,500)..."
-                           class="brutal-input w-full bg-brutal-bg border-3 border-black p-4 font-mono font-extrabold text-2xl sm:text-3xl" dir="ltr">
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                    <div class="bg-brutal-yellow border-3 border-black p-4 shadow-brutal-sm">
-                        <div class="text-xs font-mono font-bold uppercase mb-1">قیمت سر به سر (Break-Even)</div>
-                        <div id="sim-stat-breakeven" class="text-2xl font-mono font-extrabold tracking-tight truncate" dir="ltr">0</div>
-                        <div class="text-[11px] font-mono mt-1 opacity-80">میانگین وزنی خریدها</div>
-                    </div>
-
-                    <div class="bg-brutal-blue border-3 border-black p-4 shadow-brutal-sm">
-                        <div class="text-xs font-mono font-bold uppercase mb-1">تعداد کل حجم (Total Qty)</div>
-                        <div id="sim-stat-qty" class="text-2xl font-mono font-extrabold tracking-tight truncate" dir="ltr">0</div>
-                        <div class="text-[11px] font-mono mt-1 opacity-80">مجموع حجم پله‌های خرید</div>
-                    </div>
-
-                    <div class="bg-brutal-pink border-3 border-black p-4 shadow-brutal-sm">
-                        <div class="text-xs font-mono font-bold uppercase mb-1">ارزش کل خرید (Total Cost)</div>
-                        <div id="sim-stat-cost" class="text-2xl font-mono font-extrabold tracking-tight truncate" dir="ltr">0</div>
-                        <div class="text-[11px] font-mono mt-1 opacity-80">مجموع سرمایه وارد شده</div>
-                    </div>
-
-                    <div id="sim-profit-card" class="bg-brutal-green border-3 border-black p-4 shadow-brutal-sm">
-                        <div class="text-xs font-mono font-bold uppercase mb-1">سود / زیان در قیمت هدف</div>
-                        <div id="sim-stat-profit" class="text-2xl font-mono font-extrabold tracking-tight truncate" dir="ltr">0</div>
-                        <div id="sim-stat-roi" class="text-[11px] font-mono font-bold mt-1" dir="ltr">بازدهی: 0%</div>
-                    </div>
-                </div>
-
-                <!-- Reverse Calculator: Desired Profit / ROI -> Required Sell Price -->
-                <div class="bg-brutal-bg border-3 border-black p-4 space-y-3">
-                    <div class="flex flex-wrap justify-between items-center gap-2">
-                        <h4 class="font-extrabold uppercase text-sm">🧮 محاسبه معکوس: با چه سودی، در چه قیمتی بفروشم؟</h4>
-                        <span class="font-mono text-[11px] font-bold bg-white border-2 border-black px-2 py-0.5">REVERSE TARGET</span>
-                    </div>
-                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 items-end">
-                        <div>
-                            <label class="block text-xs font-mono font-bold uppercase mb-1">درصد سود دلخواه (%)</label>
-                            <input type="text" inputmode="decimal" id="sim-desired-pct"
-                                   oninput="formatFormattedInput(this, true); calcSellPriceFromPct()"
-                                   placeholder="مثلاً: 20"
-                                   class="brutal-input w-full bg-white border-3 border-black p-2.5 font-mono font-bold" dir="ltr">
-                        </div>
-                        <div>
-                            <label class="block text-xs font-mono font-bold uppercase mb-1">یا مبلغ سود دلخواه (تومان/ریال)</label>
-                            <input type="text" inputmode="decimal" id="sim-desired-amount"
-                                   oninput="formatFormattedInput(this, true); calcSellPriceFromAmount()"
-                                   placeholder="مثلاً: 500,000"
-                                   class="brutal-input w-full bg-white border-3 border-black p-2.5 font-mono font-bold" dir="ltr">
-                        </div>
-                        <div class="bg-brutal-yellow border-3 border-black px-3 py-2 shadow-brutal-sm">
-                            <div class="text-[10px] font-mono font-bold uppercase">قیمت فروش پیشنهادی</div>
-                            <div id="sim-suggested-sell-price" class="font-mono font-extrabold text-xl truncate" dir="ltr">---</div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Add Buy Step Form -->
-                <div class="bg-brutal-bg border-3 border-black p-4">
-                    <h4 class="font-extrabold uppercase text-sm mb-3">➕ افزودن پله خرید جدید</h4>
-                    <form onsubmit="addSimulatorRow(event)" class="grid grid-cols-1 sm:grid-cols-12 gap-3">
-                        <div class="sm:col-span-5">
-                            <label class="block text-xs font-mono font-bold uppercase mb-1">حجم خرید (Volume / Qty)</label>
-                            <input type="text" inputmode="decimal" id="sim-qty-input" required oninput="formatFormattedInput(this, false)" placeholder="مثلاً: 1,000"
-                                   class="brutal-input w-full bg-white border-3 border-black p-2.5 font-mono font-bold" dir="ltr">
-                        </div>
-                        <div class="sm:col-span-5">
-                            <label class="block text-xs font-mono font-bold uppercase mb-1">قیمت خرید (Buy Price)</label>
-                            <input type="text" inputmode="decimal" id="sim-price-input" required oninput="formatFormattedInput(this, false)" placeholder="مثلاً: 1,200"
-                                   class="brutal-input w-full bg-white border-3 border-black p-2.5 font-mono font-bold" dir="ltr">
-                        </div>
-                        <div class="sm:col-span-2 flex items-end">
-                            <button type="submit" class="brutal-btn w-full bg-brutal-green text-black border-3 border-black p-2.5 font-extrabold uppercase shadow-brutal-sm">
-                                + افزودن
-                            </button>
-                        </div>
-                    </form>
-                </div>
-
-                <!-- Simulator Buy Steps Table -->
-                <div class="space-y-2">
-                    <div class="flex justify-between items-center">
-                        <h4 class="font-extrabold uppercase text-sm">پله‌های خرید ثبت‌شده</h4>
-                        <span id="sim-count-badge" class="font-mono text-xs font-bold bg-black text-white px-2 py-0.5">0 STEPS</span>
-                    </div>
-                    <div class="border-3 border-black overflow-x-auto">
-                        <table class="w-full text-left border-collapse font-mono text-sm">
-                            <thead>
-                                <tr class="bg-black text-white uppercase text-xs">
-                                    <th class="p-3 border-r-2 border-gray-700">#</th>
-                                    <th class="p-3 border-r-2 border-gray-700">حجم</th>
-                                    <th class="p-3 border-r-2 border-gray-700">قیمت خرید</th>
-                                    <th class="p-3 border-r-2 border-gray-700">ارزش پله</th>
-                                    <th class="p-3 text-center">حذف</th>
-                                </tr>
-                            </thead>
-                            <tbody id="sim-table-body" class="divide-y-3 divide-black bg-white">
-                                <!-- Rows rendered dynamically -->
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
-            </section>
-        </div>
-
     </main>
 
     <script>
+        /**
+         * IRAN BOURSE CALL OPTIONS NEUBRUTALIST DESK
+         * Tailored specifically for Call Options (اختیار خرید) — no daily price limits.
+         */
+
         const STORAGE_KEY = 'iran_bourse_brutalist_v1';
 
         const THEMES = {
             classic: { bg: '#F4F4F0', primary: '#FFDE00', accent: '#FF90E8' },
-            cyber: { bg: '#ECFEFF', primary: '#00F5D4', accent: '#FF66C4' },
-            sunset: { bg: '#FFF7ED', primary: '#FF9E00', accent: '#FF4D4D' },
-            mint: { bg: '#F0FDF4', primary: '#A3E635', accent: '#38BDF8' }
-        };
-
-        const MATERIAL_THEMES = {
-            indigo: {
-                bg: '#F8FAFC',
-                surface: '#FFFFFF',
-                surfaceAlt: '#F1F5F9',
-                text: '#0F172A',
-                muted: '#64748B',
-                border: 'rgba(148, 163, 184, 0.28)',
-                primary: '#4F46E5',
-                primaryContainer: '#E0E7FF',
-                onPrimaryContainer: '#1E1B4B',
-                secondaryContainer: '#DCFCE7',
-                onSecondaryContainer: '#14532D',
-                tertiaryContainer: '#E0F2FE',
-                onTertiaryContainer: '#0C4A6E',
-                accentContainer: '#FCE7F3',
-                onAccentContainer: '#831843',
-                ring: 'rgba(79, 70, 229, 0.25)'
-            },
-            emerald: {
-                bg: '#F2FBF7',
-                surface: '#FFFFFF',
-                surfaceAlt: '#ECFDF5',
-                text: '#064E3B',
-                muted: '#4B5563',
-                border: 'rgba(52, 211, 153, 0.30)',
-                primary: '#059669',
-                primaryContainer: '#D1FAE5',
-                onPrimaryContainer: '#064E3B',
-                secondaryContainer: '#DCFCE7',
-                onSecondaryContainer: '#14532D',
-                tertiaryContainer: '#E0F2FE',
-                onTertiaryContainer: '#0C4A6E',
-                accentContainer: '#FEF3C7',
-                onAccentContainer: '#78350F',
-                ring: 'rgba(5, 150, 105, 0.25)'
-            },
-            rose: {
-                bg: '#FFF5F7',
-                surface: '#FFFFFF',
-                surfaceAlt: '#FFF1F2',
-                text: '#4C0519',
-                muted: '#6B7280',
-                border: 'rgba(251, 113, 133, 0.30)',
-                primary: '#E11D48',
-                primaryContainer: '#FFE4E6',
-                onPrimaryContainer: '#881337',
-                secondaryContainer: '#DCFCE7',
-                onSecondaryContainer: '#14532D',
-                tertiaryContainer: '#E0E7FF',
-                onTertiaryContainer: '#312E81',
-                accentContainer: '#FCE7F3',
-                onAccentContainer: '#831843',
-                ring: 'rgba(225, 29, 72, 0.25)'
-            },
-            dark: {
-                bg: '#0B1120',
-                surface: '#1E293B',
-                surfaceAlt: '#0F172A',
-                text: '#F8FAFC',
-                muted: '#94A3B8',
-                border: 'rgba(148, 163, 184, 0.20)',
-                primary: '#6366F1',
-                primaryContainer: '#312E81',
-                onPrimaryContainer: '#E0E7FF',
-                secondaryContainer: '#14532D',
-                onSecondaryContainer: '#DCFCE7',
-                tertiaryContainer: '#0C4A6E',
-                onTertiaryContainer: '#E0F2FE',
-                accentContainer: '#831843',
-                onAccentContainer: '#FCE7F3',
-                ring: 'rgba(99, 102, 241, 0.35)'
-            }
+            cyber:   { bg: '#E0F7FA', primary: '#00F5D4', accent: '#FEE440' },
+            sunset:  { bg: '#FFF3E0', primary: '#FF9E00', accent: '#FF5400' },
+            mint:    { bg: '#F0FDF4', primary: '#A3E635', accent: '#38BDF8' }
         };
 
         const FONTS = {
-            vazirmatn: {
-                sans: "'Vazirmatn', 'Space Grotesk', sans-serif",
-                mono: "'JetBrains Mono', 'Vazirmatn', monospace"
-            },
-            lalezar: {
-                sans: "'Lalezar', 'Vazirmatn', sans-serif",
-                mono: "'JetBrains Mono', 'Vazirmatn', monospace"
-            },
-            grotesk: {
-                sans: "'Space Grotesk', 'Vazirmatn', sans-serif",
-                mono: "'IBM Plex Mono', 'JetBrains Mono', monospace"
-            },
-            mono: {
-                sans: "'JetBrains Mono', 'Vazirmatn', monospace",
-                mono: "'JetBrains Mono', 'Vazirmatn', monospace"
-            }
+            vazirmatn: { sans: "'Vazirmatn', 'Space Grotesk', sans-serif", mono: "'JetBrains Mono', 'Vazirmatn', monospace" },
+            lalezar:   { sans: "'Lalezar', 'Vazirmatn', sans-serif", mono: "'JetBrains Mono', 'Vazirmatn', monospace" },
+            grotesk:   { sans: "'Space Grotesk', 'Vazirmatn', sans-serif", mono: "'JetBrains Mono', 'Vazirmatn', monospace" },
+            mono:      { sans: "'JetBrains Mono', 'IBM Plex Mono', 'Vazirmatn', monospace", mono: "'JetBrains Mono', 'Vazirmatn', monospace" }
         };
 
         const FONT_SIZES = {
             small: '14px',
             medium: '16px',
-            large: '18px'
+            large: '18.5px'
         };
-
-        /**
-         * Jalali (Persian) Date Helper without external libraries
-         */
-        function getTodayJalali() {
-            try {
-                const formatted = new Intl.DateTimeFormat('en-US-u-ca-persian', {
-                    year: 'numeric',
-                    month: '2-digit',
-                    day: '2-digit'
-                }).format(new Date());
-                // formatted is typically MM/DD/YYYY or YYYY/MM/DD depending on runtime; normalize safely
-                const parts = formatted.split('/');
-                if (parts.length === 3) {
-                    if (parts[2].length === 4) {
-                        return `${parts[2]}/${parts[0]}/${parts[1]}`;
-                    }
-                    return `${parts[0]}/${parts[1]}/${parts[2]}`;
-                }
-                return formatted;
-            } catch (e) {
-                return new Date().toISOString().split('T')[0];
-            }
-        }
 
         // Default initial state tailored for Call Options (ضفولاد / ضهرم)
         const defaultState = {
             activePage: 'notebook',
             settings: {
                 stepPercent: 10,
-                designSystem: 'neubrutalist',
                 theme: 'classic',
-                materialTheme: 'indigo',
                 fontFamily: 'vazirmatn',
                 fontSize: 'medium'
             },
@@ -1185,71 +682,14 @@
                 }
             ],
             dailyLogs: [
-                { id: 'day_1', date: getTodayJalali(), amount: 4500000, note: 'سود نوسان‌گیری روی ضفولاد' }
+                { id: 'day_1', date: new Date().toISOString().split('T')[0], amount: 4500000, note: 'سود نوسان‌گیری روی ضفولاد' }
             ],
-            sizingRows: [
-                { id: 'sz_1', label: 'سبد نمونه', total: 17636671 }
-            ],
-            simRows: [
-                { id: 'sim_1', qty: 1000, price: 1200 },
-                { id: 'sim_2', qty: 1000, price: 1000 }
-            ],
-            simTargetPrice: 1300,
             notepad: "📌 نکات اختیار خرید:\n- بررسی اهرم و فاصله تا قیمت اعمال قبل از ورود.\n- پله اول خرید با ۳۰٪ سرمایه و پله‌های بعدی در افت‌های ۱۰٪ یا ۱۵٪.\n- بدون دامنه نوسان: مدیریت ریسک و حد ضرر ذهنی فراموش نشود!"
         };
 
         let appState = loadState();
         let currentOrderSide = 'BUY';
         let clearConfirmTimeout = null;
-
-        /**
-         * Live Comma Digit Separator for Inputs (e.g., 3000000 -> 3,000,000)
-         */
-        function normalizeDigits(str) {
-            const persianDigits = '۰۱۲۳۴۵۶۷۸۹';
-            const arabicDigits = '٠١٢٣٤٥٦٧٨٩';
-            return String(str)
-                .replace(/[۰-۹]/g, d => persianDigits.indexOf(d))
-                .replace(/[٠-٩]/g, d => arabicDigits.indexOf(d));
-        }
-
-        function formatCommaString(rawVal, allowNegative = false) {
-            let clean = normalizeDigits(rawVal).replace(/,/g, '').trim();
-            if (!clean) return '';
-
-            let isNeg = false;
-            if (allowNegative && clean.startsWith('-')) {
-                isNeg = true;
-                clean = clean.slice(1);
-            }
-            clean = clean.replace(/[^0-9.]/g, '');
-
-            const parts = clean.split('.');
-            let intPart = parts[0] || '';
-            const decPart = parts.length > 1 ? parts.slice(1).join('') : null;
-
-            if (intPart.length > 1 && intPart.startsWith('0')) {
-                intPart = String(parseInt(intPart, 10) || 0);
-            }
-            const formattedInt = intPart.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
-
-            let result = (isNeg ? '-' : '') + formattedInt;
-            if (decPart !== null) {
-                result += '.' + decPart;
-            }
-            return result;
-        }
-
-        function formatFormattedInput(inputEl, allowNegative = false) {
-            inputEl.value = formatCommaString(inputEl.value, allowNegative);
-        }
-
-        function parseFormattedNumber(val) {
-            if (val === null || val === undefined) return NaN;
-            const cleaned = normalizeDigits(String(val)).replace(/,/g, '').trim();
-            if (!cleaned || cleaned === '-' || cleaned === '.') return NaN;
-            return parseFloat(cleaned);
-        }
 
         /**
          * Load state from localStorage safely
@@ -1266,18 +706,13 @@
                     activePage: parsed.activePage || 'notebook',
                     settings: {
                         stepPercent: parsed.settings?.stepPercent || 10,
-                        designSystem: parsed.settings?.designSystem || 'neubrutalist',
                         theme: parsed.settings?.theme || 'classic',
-                        materialTheme: parsed.settings?.materialTheme || 'indigo',
                         fontFamily: parsed.settings?.fontFamily || 'vazirmatn',
                         fontSize: parsed.settings?.fontSize || 'medium'
                     },
                     activeSymbolId: parsed.activeSymbolId || (parsed.symbols?.[0]?.id || null),
                     symbols: Array.isArray(parsed.symbols) ? parsed.symbols : [],
                     dailyLogs: Array.isArray(parsed.dailyLogs) ? parsed.dailyLogs : [],
-                    sizingRows: Array.isArray(parsed.sizingRows) ? parsed.sizingRows : [],
-                    simRows: Array.isArray(parsed.simRows) ? parsed.simRows : [],
-                    simTargetPrice: parsed.simTargetPrice || '',
                     notepad: typeof parsed.notepad === 'string' ? parsed.notepad : ''
                 };
             } catch (e) {
@@ -1298,58 +733,18 @@
         }
 
         /**
-         * Apply Design System (Neubrutalist / Material 3), Theme, Font Family, and Font Size
+         * Apply Theme, Font Family, and Font Size dynamically
          */
         function applyAppearance() {
-            const { designSystem, theme, materialTheme, fontFamily, fontSize } = appState.settings;
-            const isMaterial = designSystem === 'material';
+            const { theme, fontFamily, fontSize } = appState.settings;
 
-            // 1. Toggle Design System Class & Theme Grids
-            document.documentElement.classList.toggle('design-material', isMaterial);
-            document.body.classList.toggle('design-material', isMaterial);
-            const neuGrid = document.getElementById('neubrutalist-themes-grid');
-            const matGrid = document.getElementById('material-themes-grid');
-            if (neuGrid && matGrid) {
-                neuGrid.classList.toggle('hidden', isMaterial);
-                neuGrid.classList.toggle('grid', !isMaterial);
-                matGrid.classList.toggle('hidden', !isMaterial);
-                matGrid.classList.toggle('grid', isMaterial);
-            }
-
-            document.querySelectorAll('[data-system-btn]').forEach(btn => {
-                if (btn.dataset.systemBtn === designSystem) {
-                    btn.classList.add('bg-brutal-yellow', 'ring-2', 'ring-black');
-                    btn.classList.remove('bg-white');
-                } else {
-                    btn.classList.remove('bg-brutal-yellow', 'ring-2', 'ring-black');
-                    btn.classList.add('bg-white');
-                }
-            });
-
-            // 2. Apply Theme CSS Variables
+            // 1. Apply Theme CSS Variables
             const t = THEMES[theme] || THEMES.classic;
             document.documentElement.style.setProperty('--theme-bg', t.bg);
             document.documentElement.style.setProperty('--theme-primary', t.primary);
             document.documentElement.style.setProperty('--theme-accent', t.accent);
 
-            const mt = MATERIAL_THEMES[materialTheme] || MATERIAL_THEMES.indigo;
-            document.documentElement.style.setProperty('--mat-bg', mt.bg);
-            document.documentElement.style.setProperty('--mat-surface', mt.surface);
-            document.documentElement.style.setProperty('--mat-surface-alt', mt.surfaceAlt);
-            document.documentElement.style.setProperty('--mat-text', mt.text);
-            document.documentElement.style.setProperty('--mat-muted', mt.muted);
-            document.documentElement.style.setProperty('--mat-border', mt.border);
-            document.documentElement.style.setProperty('--mat-primary', mt.primary);
-            document.documentElement.style.setProperty('--mat-primary-container', mt.primaryContainer);
-            document.documentElement.style.setProperty('--mat-on-primary-container', mt.onPrimaryContainer);
-            document.documentElement.style.setProperty('--mat-secondary-container', mt.secondaryContainer);
-            document.documentElement.style.setProperty('--mat-on-secondary-container', mt.onSecondaryContainer);
-            document.documentElement.style.setProperty('--mat-tertiary-container', mt.tertiaryContainer);
-            document.documentElement.style.setProperty('--mat-on-tertiary-container', mt.onTertiaryContainer);
-            document.documentElement.style.setProperty('--mat-accent-container', mt.accentContainer);
-            document.documentElement.style.setProperty('--mat-on-accent-container', mt.onAccentContainer);
-            document.documentElement.style.setProperty('--mat-ring', mt.ring);
-
+            // Highlight active theme button
             document.querySelectorAll('[data-theme-btn]').forEach(btn => {
                 if (btn.dataset.themeBtn === theme) {
                     btn.classList.add('ring-4', 'ring-black', '-translate-y-0.5');
@@ -1358,22 +753,14 @@
                 }
             });
 
-            document.querySelectorAll('[data-mat-btn]').forEach(btn => {
-                if (btn.dataset.matBtn === materialTheme) {
-                    btn.classList.add('ring-4', 'ring-indigo-500', '-translate-y-0.5');
-                } else {
-                    btn.classList.remove('ring-4', 'ring-indigo-500', '-translate-y-0.5');
-                }
-            });
-
-            // 3. Apply Font Family
+            // 2. Apply Font Family
             const f = FONTS[fontFamily] || FONTS.vazirmatn;
             document.documentElement.style.setProperty('--app-font', f.sans);
             document.documentElement.style.setProperty('--app-mono', f.mono);
             const fontSelect = document.getElementById('setting-font-family');
             if (fontSelect) fontSelect.value = fontFamily;
 
-            // 4. Apply Font Size
+            // 3. Apply Font Size
             document.documentElement.style.fontSize = FONT_SIZES[fontSize] || '16px';
             document.querySelectorAll('[data-size-btn]').forEach(btn => {
                 if (btn.dataset.sizeBtn === fontSize) {
@@ -1386,25 +773,11 @@
             });
         }
 
-        function setDesignSystem(systemKey) {
-            appState.settings.designSystem = systemKey;
-            saveStateToDisk();
-            applyAppearance();
-            showToast(`سیستم طراحی تغییر کرد: ${systemKey === 'material' ? 'Material Design' : 'Neubrutalist'}`, 'success');
-        }
-
         function applyTheme(themeKey) {
             appState.settings.theme = themeKey;
             saveStateToDisk();
             applyAppearance();
             showToast(`تم تغییر کرد: ${themeKey.toUpperCase()}`, 'success');
-        }
-
-        function applyMaterialTheme(matKey) {
-            appState.settings.materialTheme = matKey;
-            saveStateToDisk();
-            applyAppearance();
-            showToast(`تم متریال تغییر کرد: ${matKey.toUpperCase()}`, 'success');
         }
 
         function updateAppearanceSettings() {
@@ -1452,8 +825,6 @@
 
             if (pageId === 'overview') renderOverview();
             if (pageId === 'daily') renderDailyLogs();
-            if (pageId === 'sizing') renderSizingTable();
-            if (pageId === 'simulator') renderSimulator();
 
             closeMobileSidebar();
         }
@@ -1567,7 +938,7 @@
 
             grid.innerHTML = '';
 
-            const price = typeof basePrice === 'number' ? basePrice : parseFormattedNumber(basePrice);
+            const price = parseFloat(basePrice);
             const hasValidPrice = !isNaN(price) && price > 0;
 
             let currentDrop = step;
@@ -1611,7 +982,7 @@
             const { breakEven } = calculateSymbolMetrics(activeSym);
             const calcInput = document.getElementById('drop-base-price');
             if (breakEven > 0) {
-                calcInput.value = formatCommaString(Number(breakEven.toFixed(2)), false);
+                calcInput.value = Number(breakEven.toFixed(2));
                 renderDropCalculator(breakEven);
                 showToast(`سر به سر ${activeSym.name} بارگذاری شد: ${formatNum(breakEven)}`, "success");
             } else {
@@ -1719,7 +1090,7 @@
             if (autoSyncCalculator) {
                 const calcInput = document.getElementById('drop-base-price');
                 if (breakEven > 0) {
-                    calcInput.value = formatCommaString(Number(breakEven.toFixed(2)), false);
+                    calcInput.value = Number(breakEven.toFixed(2));
                     renderDropCalculator(breakEven);
                 } else {
                     calcInput.value = '';
@@ -1797,8 +1168,8 @@
             const qtyInput = document.getElementById('tx-qty');
             const priceInput = document.getElementById('tx-price');
 
-            const qty = parseFormattedNumber(qtyInput.value);
-            const price = parseFormattedNumber(priceInput.value);
+            const qty = parseFloat(qtyInput.value);
+            const price = parseFloat(priceInput.value);
 
             if (isNaN(qty) || qty <= 0 || isNaN(price) || price <= 0) {
                 showToast("تعداد و قیمت معتبر وارد کنید", "error");
@@ -1958,7 +1329,7 @@
         function renderDailyLogs() {
             const dateInput = document.getElementById('daily-date-input');
             if (dateInput && !dateInput.value) {
-                dateInput.value = getTodayJalali();
+                dateInput.value = new Date().toISOString().split('T')[0];
             }
 
             let netTotal = 0;
@@ -2016,7 +1387,7 @@
         function addDailyLog(e) {
             e.preventDefault();
             const dateVal = document.getElementById('daily-date-input').value.trim();
-            const amountVal = parseFormattedNumber(document.getElementById('daily-amount-input').value);
+            const amountVal = parseFloat(document.getElementById('daily-amount-input').value);
             const noteVal = document.getElementById('daily-note-input').value.trim();
 
             if (!dateVal || isNaN(amountVal)) {
@@ -2046,274 +1417,6 @@
         }
 
         /**
-         * Page 05: Position Sizing (Total * 7% -> Keep only first digit, rest zeros)
-         * Example: 1234567 -> 1000000
-         */
-        function calculateLeadingDigitAllocation(totalAmount) {
-            if (!totalAmount || totalAmount <= 0 || isNaN(totalAmount)) {
-                return { exact: 0, rounded: 0 };
-            }
-            const exact = totalAmount * 0.07;
-            const floored = Math.floor(exact);
-            if (floored < 1) {
-                return { exact, rounded: 0 };
-            }
-            const digitsStr = String(floored);
-            const firstDigit = Number(digitsStr[0]);
-            const power = Math.pow(10, digitsStr.length - 1);
-            const rounded = firstDigit * power;
-            return { exact, rounded };
-        }
-
-        function updateSizingPreview() {
-            const rawTotal = parseFormattedNumber(document.getElementById('sizing-total-input').value);
-            const { exact, rounded } = calculateLeadingDigitAllocation(rawTotal);
-            document.getElementById('sizing-live-result').textContent = formatNum(rounded);
-            document.getElementById('sizing-raw-hint').textContent = `7% exact: ${formatNum(exact)}`;
-        }
-
-        function renderSizingTable() {
-            const tbody = document.getElementById('sizing-table-body');
-            const badge = document.getElementById('sizing-count-badge');
-            if (!tbody) return;
-
-            badge.textContent = `${appState.sizingRows.length} ROWS`;
-            tbody.innerHTML = '';
-
-            if (appState.sizingRows.length === 0) {
-                tbody.innerHTML = `<tr><td colspan="6" class="p-6 text-center text-gray-500 font-bold">هنوز عددی به جدول اضافه نشده است.</td></tr>`;
-                return;
-            }
-
-            appState.sizingRows.forEach((row, idx) => {
-                const { exact, rounded } = calculateLeadingDigitAllocation(Number(row.total));
-                const tr = document.createElement('tr');
-                tr.className = 'hover:bg-yellow-50';
-                tr.innerHTML = `
-                    <td class="p-3 border-r-3 border-black font-bold">${idx + 1}</td>
-                    <td class="p-3 border-r-3 border-black font-bold text-gray-800">${row.label || '—'}</td>
-                    <td class="p-3 border-r-3 border-black font-bold" dir="ltr">${formatNum(row.total)}</td>
-                    <td class="p-3 border-r-3 border-black text-gray-600" dir="ltr">${formatNum(exact)}</td>
-                    <td class="p-3 border-r-3 border-black font-extrabold" dir="ltr">
-                        <span class="bg-brutal-green border-2 border-black px-2.5 py-0.5 inline-block">
-                            ${formatNum(rounded)}
-                        </span>
-                    </td>
-                    <td class="p-3 text-center">
-                        <button onclick="deleteSizingRow('${row.id}')" class="brutal-btn bg-brutal-red text-white border-2 border-black px-2 py-0.5 text-xs font-bold shadow-brutal-sm">
-                            DEL
-                        </button>
-                    </td>
-                `;
-                tbody.appendChild(tr);
-            });
-        }
-
-        function addSizingRow(e) {
-            e.preventDefault();
-            const totalInput = document.getElementById('sizing-total-input');
-            const labelInput = document.getElementById('sizing-label-input');
-            const totalVal = parseFormattedNumber(totalInput.value);
-
-            if (isNaN(totalVal) || totalVal <= 0) {
-                showToast("مبلغ کل سرمایه را معتبر وارد کنید", "error");
-                return;
-            }
-
-            const { rounded } = calculateLeadingDigitAllocation(totalVal);
-            appState.sizingRows.unshift({
-                id: 'sz_' + Date.now(),
-                label: labelInput.value.trim(),
-                total: totalVal
-            });
-
-            saveStateToDisk();
-            totalInput.value = '';
-            labelInput.value = '';
-            updateSizingPreview();
-            renderSizingTable();
-            showToast(`اضافه شد: هر خرید ${formatNum(rounded)}`, 'success');
-        }
-
-        function deleteSizingRow(id) {
-            appState.sizingRows = appState.sizingRows.filter(r => r.id !== id);
-            saveStateToDisk();
-            renderSizingTable();
-            showToast("ردیف از جدول حذف شد", "info");
-        }
-
-        /**
-         * Reverse Profit Calculators for Page 06 (Desired % or Amount -> Required Sell Price)
-         */
-        function getSimulatorTotals() {
-            let totalQty = 0;
-            let totalCost = 0;
-            (appState.simRows || []).forEach(r => {
-                const q = Number(r.qty) || 0;
-                const p = Number(r.price) || 0;
-                totalQty += q;
-                totalCost += (q * p);
-            });
-            return { totalQty, totalCost };
-        }
-
-        function calcSellPriceFromPct() {
-            const pctEl = document.getElementById('sim-desired-pct');
-            const amtEl = document.getElementById('sim-desired-amount');
-            const outEl = document.getElementById('sim-suggested-sell-price');
-            const { totalQty, totalCost } = getSimulatorTotals();
-            const pct = parseFormattedNumber(pctEl.value);
-
-            if (totalQty <= 0 || isNaN(pct)) {
-                outEl.textContent = '---';
-                return;
-            }
-            const profitAmt = totalCost * (pct / 100);
-            const sellPrice = (totalCost + profitAmt) / totalQty;
-            amtEl.value = formatCommaString(Number(profitAmt.toFixed(2)), true);
-            outEl.textContent = formatNum(sellPrice);
-        }
-
-        function calcSellPriceFromAmount() {
-            const pctEl = document.getElementById('sim-desired-pct');
-            const amtEl = document.getElementById('sim-desired-amount');
-            const outEl = document.getElementById('sim-suggested-sell-price');
-            const { totalQty, totalCost } = getSimulatorTotals();
-            const profitAmt = parseFormattedNumber(amtEl.value);
-
-            if (totalQty <= 0 || isNaN(profitAmt)) {
-                outEl.textContent = '---';
-                return;
-            }
-            const sellPrice = (totalCost + profitAmt) / totalQty;
-            const pct = totalCost > 0 ? (profitAmt / totalCost) * 100 : 0;
-            pctEl.value = formatCommaString(Number(pct.toFixed(2)), true);
-            outEl.textContent = formatNum(sellPrice);
-        }
-
-        function updateSimulatorResults() {
-            const { totalQty, totalCost } = getSimulatorTotals();
-            const breakEven = totalQty > 0 ? (totalCost / totalQty) : 0;
-
-            const targetInput = document.getElementById('sim-target-price');
-            const targetPrice = parseFormattedNumber(targetInput ? targetInput.value : '');
-            appState.simTargetPrice = !isNaN(targetPrice) && targetPrice > 0 ? targetPrice : '';
-            saveStateToDisk();
-
-            document.getElementById('sim-stat-breakeven').textContent = formatNum(breakEven);
-            document.getElementById('sim-stat-qty').textContent = formatNum(totalQty);
-            document.getElementById('sim-stat-cost').textContent = formatNum(totalCost);
-
-            const profitCard = document.getElementById('sim-profit-card');
-            const profitEl = document.getElementById('sim-stat-profit');
-            const roiEl = document.getElementById('sim-stat-roi');
-
-            if (totalQty > 0 && !isNaN(targetPrice) && targetPrice > 0) {
-                const targetValue = totalQty * targetPrice;
-                const profit = targetValue - totalCost;
-                const roiPct = totalCost > 0 ? ((profit / totalCost) * 100) : 0;
-
-                profitEl.textContent = (profit > 0 ? '+' : '') + formatNum(profit);
-                roiEl.textContent = `بازدهی: ${roiPct > 0 ? '+' : ''}${roiPct.toFixed(2)}%`;
-
-                if (profit < 0) {
-                    profitCard.className = 'bg-brutal-red text-white border-3 border-black p-4 shadow-brutal-sm';
-                } else {
-                    profitCard.className = 'bg-brutal-green text-black border-3 border-black p-4 shadow-brutal-sm';
-                }
-            } else {
-                profitEl.textContent = '0';
-                roiEl.textContent = 'قیمت هدف را وارد کنید';
-                profitCard.className = 'bg-brutal-green text-black border-3 border-black p-4 shadow-brutal-sm';
-            }
-
-            // Refresh reverse sell price suggestion if user has typed a desired % or amount
-            const pctVal = document.getElementById('sim-desired-pct')?.value;
-            if (pctVal) calcSellPriceFromPct();
-        }
-
-        function renderSimulator() {
-            const targetInput = document.getElementById('sim-target-price');
-            if (targetInput && appState.simTargetPrice !== '' && appState.simTargetPrice !== undefined) {
-                targetInput.value = formatCommaString(appState.simTargetPrice, false);
-            }
-
-            const rows = Array.isArray(appState.simRows) ? appState.simRows : [];
-            const badge = document.getElementById('sim-count-badge');
-            if (badge) badge.textContent = `${rows.length} STEPS`;
-
-            const tbody = document.getElementById('sim-table-body');
-            if (tbody) {
-                tbody.innerHTML = '';
-                if (rows.length === 0) {
-                    tbody.innerHTML = `<tr><td colspan="5" class="p-6 text-center text-gray-500 font-bold">هنوز پله خریدی در شبیه‌ساز ثبت نشده است.</td></tr>`;
-                } else {
-                    rows.forEach((row, idx) => {
-                        const qty = Number(row.qty) || 0;
-                        const price = Number(row.price) || 0;
-                        const subtotal = qty * price;
-                        const tr = document.createElement('tr');
-                        tr.className = 'hover:bg-yellow-50';
-                        tr.innerHTML = `
-                            <td class="p-3 border-r-3 border-black font-bold">${idx + 1}</td>
-                            <td class="p-3 border-r-3 border-black font-bold" dir="ltr">${formatNum(qty)}</td>
-                            <td class="p-3 border-r-3 border-black font-bold" dir="ltr">${formatNum(price)}</td>
-                            <td class="p-3 border-r-3 border-black font-extrabold" dir="ltr">${formatNum(subtotal)}</td>
-                            <td class="p-3 text-center">
-                                <button onclick="deleteSimulatorRow('${row.id}')" class="brutal-btn bg-brutal-red text-white border-2 border-black px-2 py-0.5 text-xs font-bold shadow-brutal-sm">
-                                    DEL
-                                </button>
-                            </td>
-                        `;
-                        tbody.appendChild(tr);
-                    });
-                }
-            }
-
-            updateSimulatorResults();
-        }
-
-        function addSimulatorRow(e) {
-            e.preventDefault();
-            const qtyInput = document.getElementById('sim-qty-input');
-            const priceInput = document.getElementById('sim-price-input');
-            const qtyVal = parseFormattedNumber(qtyInput.value);
-            const priceVal = parseFormattedNumber(priceInput.value);
-
-            if (isNaN(qtyVal) || qtyVal <= 0 || isNaN(priceVal) || priceVal <= 0) {
-                showToast("حجم و قیمت خرید را معتبر وارد کنید", "error");
-                return;
-            }
-
-            if (!Array.isArray(appState.simRows)) appState.simRows = [];
-            appState.simRows.push({
-                id: 'sim_' + Date.now(),
-                qty: qtyVal,
-                price: priceVal
-            });
-
-            saveStateToDisk();
-            qtyInput.value = '';
-            priceInput.value = '';
-            renderSimulator();
-            showToast(`پله خرید اضافه شد: ${formatNum(qtyVal)} @ ${formatNum(priceVal)}`, 'success');
-        }
-
-        function deleteSimulatorRow(id) {
-            appState.simRows = (appState.simRows || []).filter(r => r.id !== id);
-            saveStateToDisk();
-            renderSimulator();
-            showToast("پله خرید حذف شد", "info");
-        }
-
-        function clearSimulatorRows() {
-            appState.simRows = [];
-            saveStateToDisk();
-            renderSimulator();
-            showToast("تمام پله‌های شبیه‌ساز پاک شدند", "info");
-        }
-
-        /**
          * Export / Import JSON Backup
          */
         function exportBackupJSON() {
@@ -2323,7 +1426,7 @@
                 const url = URL.createObjectURL(blob);
                 const a = document.createElement('a');
                 a.href = url;
-                a.download = `iran_bourse_options_backup_${getTodayJalali().replace(/\//g, '-')}.json`;
+                a.download = `iran_bourse_options_backup_${new Date().toISOString().split('T')[0]}.json`;
                 document.body.appendChild(a);
                 a.click();
                 a.remove();
@@ -2348,18 +1451,13 @@
                         activePage: parsed.activePage || 'notebook',
                         settings: {
                             stepPercent: parsed.settings?.stepPercent || 10,
-                            designSystem: parsed.settings?.designSystem || 'neubrutalist',
                             theme: parsed.settings?.theme || 'classic',
-                            materialTheme: parsed.settings?.materialTheme || 'indigo',
                             fontFamily: parsed.settings?.fontFamily || 'vazirmatn',
                             fontSize: parsed.settings?.fontSize || 'medium'
                         },
                         activeSymbolId: parsed.activeSymbolId || (parsed.symbols?.[0]?.id || null),
                         symbols: Array.isArray(parsed.symbols) ? parsed.symbols : [],
                         dailyLogs: Array.isArray(parsed.dailyLogs) ? parsed.dailyLogs : [],
-                        sizingRows: Array.isArray(parsed.sizingRows) ? parsed.sizingRows : [],
-                        simRows: Array.isArray(parsed.simRows) ? parsed.simRows : [],
-                        simTargetPrice: parsed.simTargetPrice || '',
                         notepad: typeof parsed.notepad === 'string' ? parsed.notepad : ''
                     };
                     saveStateToDisk();
@@ -2367,8 +1465,6 @@
                     renderNotebook(true);
                     renderOverview();
                     renderDailyLogs();
-                    renderSizingTable();
-                    renderSimulator();
                     loadNotepadUI();
                     navigateTo(appState.activePage);
                     toggleSettingsModal();
@@ -2449,8 +1545,6 @@
             renderNotebook(true);
             renderOverview();
             renderDailyLogs();
-            renderSizingTable();
-            renderSimulator();
             loadNotepadUI();
             navigateTo(appState.activePage || 'notebook');
         });
